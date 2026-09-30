@@ -1,0 +1,6 @@
+{
+  "name": "FlowSpace Workspace",
+  "description": "A complete, modern, responsive web and mobile workspace application for managing projects, tasks, budgets, and team workflows with secure data storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
